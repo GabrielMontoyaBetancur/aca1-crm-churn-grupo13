@@ -1,0 +1,32 @@
+[
+  {
+    "Modelo": "logistic_regression",
+    "CV_ROC_AUC": 0.7416,
+    "ROC_AUC": 0.7808,
+    "PR_AUC": 0.545,
+    "F1_038": 0.5455,
+    "Recall_038": 0.8611,
+    "Umbral_Opt": 0.32,
+    "Beneficio_Neto_USD": 5175.0
+  },
+  {
+    "Modelo": "lightgbm",
+    "CV_ROC_AUC": 0.6716,
+    "ROC_AUC": 0.7133,
+    "PR_AUC": 0.4394,
+    "F1_038": 0.4571,
+    "Recall_038": 0.4444,
+    "Umbral_Opt": 0.16,
+    "Beneficio_Neto_USD": 4447.0
+  },
+  {
+    "Modelo": "mlp_neural_net",
+    "CV_ROC_AUC": 0.7268,
+    "ROC_AUC": 0.775,
+    "PR_AUC": 0.5307,
+    "F1_038": 0.563,
+    "Recall_038": 0.6204,
+    "Umbral_Opt": 0.2,
+    "Beneficio_Neto_USD": 5255.0
+  }
+]

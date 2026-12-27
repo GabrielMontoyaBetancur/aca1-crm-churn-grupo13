@@ -1,0 +1,18 @@
+# ACA N° 1 — Grupo 13 (Streamlit + ML)
+
+1. Abrir CMD en esta carpeta:
+   cd C:\Proyectos\ACA1_Grupo13
+
+2. Crear y activar entorno virtual:
+   py -m venv .venv
+   .venv\Scripts\activate
+
+3. Instalar dependencias:
+   python -m pip install --upgrade pip
+   python -m pip install -r requirements.txt
+
+4. Generar modelos iniciales en artifacts/ (demo Olist o tu CSV real):
+   python train_pipeline.py
+
+5. Ejecutar Streamlit:
+   streamlit run app.py

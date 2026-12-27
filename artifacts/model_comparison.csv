@@ -1,0 +1,4 @@
+Modelo,CV_ROC_AUC,ROC_AUC,PR_AUC,F1_038,Recall_038,Umbral_Opt,Beneficio_Neto_USD
+logistic_regression,0.7416,0.7808,0.545,0.5455,0.8611,0.32,5175.0
+lightgbm,0.6716,0.7133,0.4394,0.4571,0.4444,0.16,4447.0
+mlp_neural_net,0.7268,0.775,0.5307,0.563,0.6204,0.2,5255.0
